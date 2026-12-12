@@ -23,6 +23,9 @@ public class Helloworld {
 		//WebDriver dr=new EdgeDriver();
 		dr.get("http://www.google.com");
 		dr.findElement(By.name("q")).sendKeys("selenium"+Keys.ENTER);
+		
+		System.err.println("user 2");
+		System.err.println("user 2");
 
 	}
 
